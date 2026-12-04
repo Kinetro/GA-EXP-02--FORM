@@ -2,31 +2,29 @@
 
 Coevaluación individual de exposiciones — Aplicaciones Distribuidas (ISR-701).
 
-## Estado
+## Contenido
 
-Estructura provisional. Pendiente incorporar la plantilla oficial del SGA, los datos de la sesión y las evaluaciones propias. No es una entrega final.
+- `informe.tex`: transcripción de las cuatro hojas de campo, niveles manuscritos, cálculo de las notas y declaración de uso de IA.
+- `hojas_campo/`: fotografías originales de BCM (T4), BMRZ (T6), ACMM (computación en la nube, sin código registrado) y LSZ (T7).
+- `caratula.tex`: carátula institucional para el SGA.
+- `imagenes/logo-uteq.jpg`: logotipo institucional.
+- `equipo.tex`: esquema auxiliar de evaluación, no se compila por separado.
 
 ## Compilación
 
-Requiere XeLaTeX para el informe y pdfLaTeX para la carátula (TeX Live o MiKTeX), los paquetes babel con español, fontspec, geometry, array, tabularx, graphicx, newtxtext y hyperref, y la fuente Times New Roman o TeX Gyre Termes para el informe. La carátula reutiliza el formato institucional de FORM-IC-01 y su logotipo local.
+Requiere pdfLaTeX (TeX Live o MiKTeX) y los paquetes babel con español, inputenc, fontenc, newtxtext, newtxmath, geometry, array, tabularx, graphicx e hyperref.
 
 ```bash
 git clone https://github.com/Kinetro/GA-EXP-02--FORM.git
 cd GA-EXP-02--FORM
-xelatex -halt-on-error informe.tex
-xelatex -halt-on-error informe.tex
-pdflatex -halt-on-error caratula.tex
-pdflatex -halt-on-error caratula.tex
+pdflatex -interaction=nonstopmode -halt-on-error informe.tex
+pdflatex -interaction=nonstopmode -halt-on-error informe.tex
+pdflatex -interaction=nonstopmode -halt-on-error caratula.tex
+pdflatex -interaction=nonstopmode -halt-on-error caratula.tex
 ```
 
-El documento principal es `informe.tex`. `equipo.tex` es un esquema provisional para copiar y completar por cada equipo observado; no se compila por separado. Adaptar el procedimiento si la plantilla oficial exige otro compilador o dependencias.
+Los archivos generados son `informe.pdf` y `caratula.pdf`. En el SGA se entrega únicamente la carátula de una página con la URL completa.
 
-## Entrega
+## Alcance
 
-- Informe LaTeX y PDF compilado en el repositorio público.
-- Una sección por equipo observado, excepto el propio.
-- Fotografías legibles de las hojas manuscritas en `hojas_campo/`.
-- Declaración de IA según el uso real.
-- En el SGA, únicamente la carátula PDF de una página con la URL completa en una línea.
-
-La evidencia, los niveles y la retroalimentación corresponden al evaluador y deben proceder de sus observaciones durante la sesión.
+Se conservaron los niveles y las anotaciones de las cuatro hojas de campo. Las notas del informe se calculan con los pesos de la guía. No se incorporan observaciones inventadas. Queda por confirmar la cobertura de los equipos observados y la disponibilidad de la plantilla oficial del docente.
