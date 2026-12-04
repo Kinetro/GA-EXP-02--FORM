@@ -1,39 +1,77 @@
 \documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
 \usepackage[spanish]{babel}
-\usepackage{fontspec}
-\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\usepackage{newtxtext,newtxmath}
 \usepackage[margin=2.2cm]{geometry}
 \usepackage{array,tabularx}
+\usepackage[hidelinks]{hyperref}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
-\newcommand{\pendiente}{\textit{[Pendiente]}}
-\newcommand{\evaluador}{QUINTERO RICO LUIS DAVID}
-\newcommand{\equipopropio}{\pendiente}
-\newcommand{\temapropio}{\pendiente}
-\newcommand{\sesion}{\pendiente}
-
+\setlength{\parskip}{5pt}
+\newcommand{\fila}[3]{#1 & #2 & #3 \\ \hline}
+\newcommand{\cabecera}[4]{\section{#1 -- #2}\textbf{Evaluador:} Quintero Rico Luis David\par\textbf{Equipo del evaluador:} LPQZ (tema por confirmar)\par\textbf{Fecha:} #3\par\textbf{Horario registrado:} #4}
+\newcommand{\nota}[8]{\subsection*{Nota sugerida}\[\frac{10\cdot #1+20\cdot #2+15\cdot #3+20\cdot #4+25\cdot #5+10\cdot #6}{4}\times 0{,}1=\frac{#7}{40}\approx #8\]}
+\newcommand{\retro}[2]{\subsection*{Retroalimentación (transcripción)}\textbf{Fortaleza:} #1\par\textbf{Mejora:} #2}
 \begin{document}
 \begin{center}
-{\large Universidad Técnica Estatal de Quevedo}\\
+{\large\bfseries Universidad Técnica Estatal de Quevedo}\\
 Facultad de Ciencias de la Computación -- Carrera de Software\\
-Aplicaciones Distribuidas (ISR-701)\\
-SPA 2026--2027\\[6pt]
-{\Large\bfseries GA-EXP-02 - FORM}\\
-Informe de coevaluación de exposiciones
+Aplicaciones Distribuidas (ISR-701) -- SPA 2026--2027\\[3pt]
+{\Large\bfseries GA-EXP-02 - FORM}\\ Informe de coevaluación de exposiciones
 \end{center}
-
-\textbf{Evaluador:} \evaluador\\
-\textbf{Equipo del evaluador:} \equipopropio\\
-\textbf{Tema del evaluador:} \temapropio\\
-\textbf{Fecha de la sesión:} \sesion
-
-\textbf{Estado:} estructura provisional, no apta para entrega. Falta incorporar la plantilla oficial y las observaciones del evaluador.
-
-% Insertar una sección por cada equipo observado, excepto el propio.
-% Usar el esquema de equipo.tex cuando se incorporen las observaciones.
-
-\section*{Declaración de uso de inteligencia artificial}
-% Completar de acuerdo con el uso real y el encuadre de la asignatura.
-\pendiente
-
+\smallskip
+\textit{Transcripción provisional de las cuatro hojas facilitadas; los niveles son los manuscritos. Los datos no registrados o contradictorios requieren confirmación del evaluador.}
+\cabecera{T4. Sockets TCP/UDP y WebSockets}{BCM}{26/11/2026}{13:54--14:20; duración 26 min; T asignado 15 min.}
+\subsection*{Niveles y evidencias}
+\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{|p{3.6cm}|c|X|}\hline Dimensión (peso) & Nivel & Anotación de la hoja de campo \\ \hline
+\fila{D1. Cumplimiento (10)}{3}{UDP en Python con WebSockets.}
+\fila{D2. Fundamentación (20)}{3}{TCP, ACK, UDP, sin conexión y reenvío, WebSockets. Nadie explicó límites de TCP.}
+\fila{D3. Desarrollo técnico (15)}{3}{UDP en Python con WebSockets. Polling y long polling y WebSockets.}
+\fila{D4. Análisis (20)}{3}{Polling y long polling y WebSockets.}
+\fila{D5. Comunicación (25)}{2}{Marcadas: diapositivas legibles y todos exponen. Pregunta: ninguna.}
+\fila{D6. Fuentes (10)}{3}{Citas IEEE.}
+\end{tabularx}
+\nota{3}{3}{3}{3}{2}{3}{275}{6{,}9}
+\retro{El ejemplo práctico.}{Preparar más ejemplos y analogías para la fácil comprensión.}
+\clearpage
+\cabecera{T6. Servicios y microservicios: SOAP y REST}{BMRZ}{26/11/2026}{12:50--12:10; duración anotada 20 min; T asignado 15 min. Horario por confirmar.}
+\subsection*{Niveles y evidencias}
+\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{|p{3.6cm}|c|X|}\hline Dimensión (peso) & Nivel & Anotación de la hoja de campo \\ \hline
+\fila{D1. Cumplimiento (10)}{3}{Sin demostración, solo ejemplos.}
+\fila{D2. Fundamentación (20)}{3}{SOAP, contrato WSDL, REST, HTTP. Sin comentarios sobre errores.}
+\fila{D3. Desarrollo técnico (15)}{3}{Sin demostración, solo ejemplos. SOAP vs REST.}
+\fila{D4. Análisis (20)}{3}{SOAP vs REST.}
+\fila{D5. Comunicación (25)}{2}{Marcadas: diapositivas legibles y todos exponen. Sin preguntas.}
+\fila{D6. Fuentes (10)}{3}{Citas IEEE.}
+\end{tabularx}
+\nota{3}{3}{3}{3}{2}{3}{275}{6{,}9}
+\retro{Ejemplo y medidas propias.}{Práctica en vivo para mejor comprensión.}
+\clearpage
+\cabecera{Computación en la nube (sin código registrado)}{ACMM}{03/12/2026}{12:40--13:15; duración 35 min; T asignado 15 min.}
+\subsection*{Niveles y evidencias}
+\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{|p{3.6cm}|c|X|}\hline Dimensión (peso) & Nivel & Anotación de la hoja de campo \\ \hline
+\fila{D1. Cumplimiento (10)}{3}{Ejemplo práctico en vivo de su funcionamiento.}
+\fila{D2. Fundamentación (20)}{3}{IaaS, PaaS, SaaS, CAP, PACELC, CP, AP. Sin comentarios sobre errores.}
+\fila{D3. Desarrollo técnico (15)}{3}{Ejemplo práctico en vivo de su funcionamiento. Spotify vs SoundCloud.}
+\fila{D4. Análisis (20)}{3}{Spotify vs SoundCloud.}
+\fila{D5. Comunicación (25)}{4}{Marcadas: sin leer, diapositivas legibles y todos exponen. No, sin preguntas.}
+\fila{D6. Fuentes (10)}{3}{Citas IEEE al final.}
+\end{tabularx}
+\nota{3}{3}{3}{3}{4}{3}{325}{8{,}1}
+\retro{Una comparación más clara y sencilla de entender.}{Colaboración, uno hizo ejemplo y el resto no.}
+\clearpage
+\cabecera{T7. Computación paralela}{LSZ}{03/12/2026}{13:25--14:27; duración 62 min; T asignado 50 min (lectura por confirmar).}
+\subsection*{Niveles y evidencias}
+\renewcommand{\arraystretch}{1.35}\begin{tabularx}{\textwidth}{|p{3.6cm}|c|X|}\hline Dimensión (peso) & Nivel & Anotación de la hoja de campo \\ \hline
+\fila{D1. Cumplimiento (10)}{3}{Demostración en vivo de terminal con Java.}
+\fila{D2. Fundamentación (20)}{3}{Hilos, procesos, concurrencia, paralelismo. Sin comentarios sobre errores.}
+\fila{D3. Desarrollo técnico (15)}{4}{Demostración en vivo de terminal con Java. Tiempos de ejecución y cantidad de hilos.}
+\fila{D4. Análisis (20)}{3}{Tiempos de ejecución y cantidad de hilos.}
+\fila{D5. Comunicación (25)}{4}{Marcadas: sin leer, diapositivas legibles y todos exponen. Sin preguntas.}
+\fila{D6. Fuentes (10)}{3}{Citas IEEE.}
+\end{tabularx}
+\nota{3}{3}{4}{3}{4}{3}{340}{8{,}5}
+\retro{Uso de analogías para fácil entendimiento y ejemplos.}{Una redacción y explicación más clara.}
+\subsection*{Declaración de uso de inteligencia artificial}
+Se utilizó ChatGPT para organizar el repositorio y el formato LaTeX, transcribir las anotaciones de las hojas de campo facilitadas y comprobar la aritmética. Los niveles, observaciones y retroalimentación proceden de las hojas manuscritas. No se añadieron hechos de la sesión no registrados.
 \end{document}
