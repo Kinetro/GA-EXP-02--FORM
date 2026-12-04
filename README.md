@@ -8,15 +8,15 @@ Estructura provisional. Pendiente incorporar la plantilla oficial del SGA, los d
 
 ## Compilación
 
-Requiere XeLaTeX (TeX Live o MiKTeX), los paquetes babel con español, fontspec, geometry, array, tabularx y hyperref, y la fuente Times New Roman o TeX Gyre Termes.
+Requiere XeLaTeX para el informe y pdfLaTeX para la carátula (TeX Live o MiKTeX), los paquetes babel con español, fontspec, geometry, array, tabularx, graphicx, newtxtext y hyperref, y la fuente Times New Roman o TeX Gyre Termes para el informe. La carátula reutiliza el formato institucional de FORM-IC-01 y su logotipo local.
 
 ```bash
 git clone https://github.com/Kinetro/GA-EXP-02--FORM.git
 cd GA-EXP-02--FORM
 xelatex -halt-on-error informe.tex
 xelatex -halt-on-error informe.tex
-xelatex -halt-on-error caratula.tex
-xelatex -halt-on-error caratula.tex
+pdflatex -halt-on-error caratula.tex
+pdflatex -halt-on-error caratula.tex
 ```
 
 El documento principal es `informe.tex`. `equipo.tex` es un esquema provisional para copiar y completar por cada equipo observado; no se compila por separado. Adaptar el procedimiento si la plantilla oficial exige otro compilador o dependencias.
